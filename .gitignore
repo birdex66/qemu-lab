@@ -1,0 +1,16 @@
+# Lab and guest artifacts
+*.img
+*.qcow2
+vmlinux*
+user-data
+
+# Credentials and local secrets
+*.key
+*.pem
+*.token
+.env
+.env.*
+
+# Local editor and OS files
+.DS_Store
+*~

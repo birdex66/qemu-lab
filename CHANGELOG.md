@@ -9,6 +9,9 @@
 
 ## 2026-12-19
 
-- Verified BCC and bpftrace package versions and reviewed the saved process tracing exercise.
-- Recorded the reported memory rationale and trace observations, with hypotheses and temporary storage risk tracked separately.
-- Updated the setup record to reflect the launcher’s 4 GiB memory setting.
+### System
+- Verified BCC and bpftrace package versions and the launcher’s 4 GiB memory setting.
+- Recorded the reported memory rationale and temporary storage risk.
+
+### Lab
+- Recorded the process tracing observations and planned literal control.

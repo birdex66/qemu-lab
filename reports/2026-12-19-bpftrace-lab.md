@@ -11,6 +11,11 @@
 - (unknown) The cause of the difference is unconfirmed. A page not yet mapped in the child is a hypothesis.
 - (reported) A syscall entry probe may miss a filename or argument. The completeness of a later hook such as `sched_process_exec` remains unconfirmed.
 
+## Lab code
+
+- [Saved C source](../labs/exec-tracing/exec_whoami.c) contains the stack copy version.
+- [Probe script](../labs/exec-tracing/execve.bt) reconstructs the reported bpftrace command.
+
 ## Commands used
 - (verified) Read the saved source over SSH. No guest programs were run by the recorder.
 

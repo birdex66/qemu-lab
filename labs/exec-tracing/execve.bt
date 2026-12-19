@@ -1,0 +1,4 @@
+tracepoint:syscalls:sys_enter_execve
+{
+    printf("pid: %d -- comm: %s -- args->filename: %s\n", pid, comm, str(args->filename));
+}

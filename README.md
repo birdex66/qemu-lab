@@ -23,6 +23,7 @@ A QEMU based Debian guest provides an environment for kernel debugging and plann
 
 - The saved process tracing exercise shows a stack copy and a child execution trace. The literal version reportedly showed an empty filename. The cause remains unknown.
 - [Process tracing lab report](reports/2026-12-19-bpftrace-lab.md)
+- [Lab source and probe](labs/exec-tracing/)
 
 ## Plans
 

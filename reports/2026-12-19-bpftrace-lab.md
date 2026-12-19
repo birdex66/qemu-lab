@@ -13,7 +13,7 @@
 
 ## Lab code
 
-- [Saved C source](../labs/exec-tracing/exec_whoami.c) contains the stack copy version.
+- [Saved C source](../labs/exec-tracing/exec_whoami.c) contains the stack copy version, saved disassembly and trace output.
 - [Probe script](../labs/exec-tracing/execve.bt) reconstructs the reported bpftrace command.
 
 ## Commands used

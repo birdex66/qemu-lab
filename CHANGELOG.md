@@ -15,4 +15,4 @@
 
 ### Lab
 - Recorded the process tracing observations and planned literal control.
-- Added the saved C source and reconstructed bpftrace probe.
+- Added the saved C source, disassembly, trace output and reconstructed bpftrace probe.

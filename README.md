@@ -6,7 +6,7 @@ A QEMU based Debian guest provides an environment for kernel debugging and plann
 
 - **Host model:** OptiPlex 5040. (reported)
 - **Virtualization:** QEMU with KVM acceleration. (reported)
-- **Guest:** Debian 13, configured with 2 virtual CPUs and 2 GiB RAM. (reported)
+- **Guest:** Debian 13 (reported). The current launcher configures 2 vCPUs, host CPU passthrough and 4 GiB RAM (verified in launcher; running guest unverified).
 - **Virtual devices:** Virtio block storage for the guest disk and cloud-init seed, plus a virtio network device using user-mode networking and SSH forwarding. A QEMU GDB stub is enabled. (reported)
 - **Debugging:** GEF connects to the QEMU GDB stub with guest kernel symbols. (reported)
 - **Access:** SSH from a client through a jump host to a container with the project mounted. (reported)
@@ -17,14 +17,16 @@ A QEMU based Debian guest provides an environment for kernel debugging and plann
 - A hardware breakpoint on `__x64_sys_openat` was hit once. (verified from shared output)
 - The container provides access to the project. (reported)
 - An SSH command to the container completed with exit status 0. (verified from shared output)
+- BCC 0.31.0 and bpftrace 0.23.2 packages are installed. (verified in package listing)
+- The saved process tracing exercise includes a child execution trace and a stack copy of the executable name. (verified in source; runtime behavior reported)
 
 ## Plans
 
-- Exercise an eBPF program in the guest during the next lab session.
+- Test the literal case again after reading the literal first. (planned)
 
 ## Records
 
 - [Open issues and risks](ISSUES.md)
 - [Change history](CHANGELOG.md)
-- [Setup snapshot](snapshots/2026-12-16-setup.md)
+- [Latest setup snapshot](snapshots/2026-12-19-setup.md)
 - [Reports](reports/)

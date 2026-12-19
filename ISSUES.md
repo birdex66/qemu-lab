@@ -4,7 +4,9 @@
 
 - **Cloud-init:** Whether the seed device applies the intended guest configuration is unknown.
 - **GEF remote I/O error:** GEF displayed `Remote I/O error: Function not implemented`; cause is unconfirmed.
-- **eBPF activity:** No evidence yet that an eBPF program has been loaded or run in the guest. Planned for the next lab session.
+- **Trace discrepancy:** The reported literal version produced an empty child filename. The cause is unconfirmed. A user page not yet mapped after `fork` is a hypothesis. The planned control reads the literal before execution.
+- **Trace completeness:** A syscall entry probe may miss a filename or argument. The suggestion to use `sched_process_exec` for more complete coverage remains unconfirmed.
+- **Temporary lab storage:** The guest temporary filesystem is tmpfs. Lab files there will be lost on reboot unless saved elsewhere.
 - **Container persistence:** The user reports only the application configuration directory is persisted. SSH and Git configuration may be lost on container recreation; the container contents were not inspected.
 
 ## Risks

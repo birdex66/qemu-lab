@@ -1,0 +1,24 @@
+tracepoint:syscalls:sys_enter_setuid
+{
+    printf("setuid triggered on: pid: %d -- comm: %s\n",pid,comm);
+    @watching[pid] = nsecs;
+}
+
+tracepoint:syscalls:sys_enter_read
+/@watching[pid]/
+{
+    @buf[tid] = args->buf
+}
+
+tracepoint:syscalls:sys_exit_read
+/@buf[tid] && args->ret > 0/
+{
+    printf("command: pid: %d -- name: %s -- command: %s -- len: %d\n",pid,comm,str(@buf[tid],args->ret),args->ret);
+    delete(@buf[tid])
+}
+
+tracepoint:syscalls:sys_exit_read
+/@buf[tid]/
+{
+    delete(@buf[tid])
+}

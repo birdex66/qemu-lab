@@ -13,6 +13,10 @@
 - **Temporary lab storage:** The guest temporary filesystem is tmpfs. Lab files there will be lost on reboot unless saved elsewhere.
 - **Container persistence:** The user reports only the application configuration directory is persisted. SSH and Git configuration may be lost on container recreation; the container contents were not inspected.
 
+## Lab issues
+
+- The setuid entry filter can miss shells without a matching entry. Read buffers may contain sensitive input. The script retains watch state without expiry.
+
 ## Risks
 
 - The project is writable from the container; review changes before running them on the host.

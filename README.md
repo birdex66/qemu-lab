@@ -19,15 +19,16 @@ A QEMU based Debian guest provides an environment for kernel debugging and plann
 - An SSH command to the container completed with exit status 0. (verified from shared output)
 - BCC 0.31.0 and bpftrace 0.23.2 packages are installed. (verified in package listing)
 
-## Lab results
+## Lab 02: Monitoring shell activity
 
-- The saved process tracing exercise shows a stack copy and a child execution trace. The literal version reportedly showed an empty filename. The cause remains unknown.
-- [Process tracing lab report](reports/2026-12-19-bpftrace-lab.md)
-- [Lab source and probe](labs/exec-tracing/)
+The reported demonstration linked a setuid entry to subsequent shell reads. The syscall trace showed a successful UID call and shell execution. Broader detection coverage remains open.
+
+- [Lab report](reports/2026-12-21-lab-02-setuid-tracing.md)
+- [Reviewed source](labs/lab-02-setuid-tracing/)
 
 ## Plans
 
-- Test the literal case again after reading the literal first. (planned)
+- Compare monitoring coverage with and without a setuid entry.
 
 ## Records
 

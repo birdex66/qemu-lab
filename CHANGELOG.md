@@ -16,3 +16,8 @@
 ### Lab
 - Recorded the process tracing observations and planned literal control.
 - Added the saved C source, disassembly, trace output and reconstructed bpftrace probe.
+
+## 2026-12-21
+
+### Lab 02
+- Recorded the shell monitoring observations, limits and reviewed source.

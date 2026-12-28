@@ -19,15 +19,16 @@ A QEMU based Debian guest provides an environment for kernel debugging and plann
 - An SSH command to the container completed with exit status 0. (verified from shared output)
 - BCC 0.31.0 and bpftrace 0.23.2 packages are installed. (verified in package listing)
 
-## Lab results
+## Lab 01: Exec tracing
 
-- The saved process tracing exercise shows a stack copy and a child execution trace. The literal version reportedly showed an empty filename. The cause remains unknown.
-- [Process tracing lab report](reports/2026-12-19-bpftrace-lab.md)
-- [Lab source and probe](labs/exec-tracing/)
+The unprivileged reproduction confirmed that a null `execve` filename returns `EFAULT` and a valid stack copy executes successfully.
+
+- [Lab report](reports/2026-12-21-lab-01-exec-tracing.md)
+- [Source and probes](labs/lab-01-exec-tracing/)
 
 ## Plans
 
-- Test the literal case again after reading the literal first. (planned)
+- Compare a valid string literal with a stack copy under the same trace.
 
 ## Records
 

@@ -8,6 +8,9 @@
 
 - **Trace discrepancy:** The reported literal version produced an empty child filename. The cause is unconfirmed. A user page not yet mapped after `fork` is a hypothesis. The planned control reads the literal before execution.
 - **Trace completeness:** A syscall entry probe may miss a filename or argument. The suggestion to use `sched_process_exec` for more complete coverage remains unconfirmed.
+- **Trace annotation:** The saved error trace labels -14 as SIGALRM. The reproduced syscall error is EFAULT.
+- **Literal comparison:** The null pointer example does not test the earlier string literal hypothesis.
+
 ## System risks
 
 - **Temporary lab storage:** The guest temporary filesystem is tmpfs. Lab files there will be lost on reboot unless saved elsewhere.

@@ -19,5 +19,7 @@
 
 ## 2026-12-21
 
+### Lab 02
+- Recorded the shell monitoring observations, limits and reviewed source.
 ### Lab 01
 - Added reviewed exec tracing source and documented the unprivileged reproduction.

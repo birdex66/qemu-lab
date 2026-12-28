@@ -20,6 +20,9 @@ Source: setup report and terminal output supplied by the user.
 - (verified) Saved source contains the stack copy and trace.
 - (reported) The literal version showed an empty child filename. The stack copy showed the identity utility. The cause is unconfirmed and a control is planned.
 
+## 2026-12-21 — Lab 02
+
+- (reported) The demonstration produced a root shell. Shared syscall and bpftrace output are summarized in [Lab 02](../reports/2026-12-21-lab-02-setuid-tracing.md).
 ## 2026-12-21 — Lab 01
 
 - (verified) Unprivileged reproduction confirmed EFAULT for the null pointer and success for the stack copy. See [Lab 01](../reports/2026-12-21-lab-01-exec-tracing.md).

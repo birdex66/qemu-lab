@@ -29,6 +29,16 @@ The reported demonstration linked a setuid entry to subsequent shell reads. The 
 ## Plans
 
 - Compare monitoring coverage with and without a setuid entry.
+## Lab 01: Exec tracing
+
+The unprivileged reproduction confirmed that a null `execve` filename returns `EFAULT` and a valid stack copy executes successfully.
+
+- [Lab report](reports/2026-12-21-lab-01-exec-tracing.md)
+- [Source and probes](labs/lab-01-exec-tracing/)
+
+## Plans
+
+- Compare a valid string literal with a stack copy under the same trace.
 
 ## Records
 

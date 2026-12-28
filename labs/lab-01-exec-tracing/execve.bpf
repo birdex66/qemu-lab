@@ -1,0 +1,7 @@
+t:syscalls:sys_enter_execve {
+    printf("enter: pid: %d -- comm: %s -- args->filename: %s\n",pid,comm,str(args->filename) );
+}
+
+t:syscalls:sys_exit_execve {
+    printf("exit: pid: %d -- comm: %s -- return_code: %d\n",pid,comm,args->ret);
+}

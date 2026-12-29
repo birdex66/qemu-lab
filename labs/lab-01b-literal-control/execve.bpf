@@ -1,0 +1,20 @@
+tracepoint:syscalls:sys_enter_execve
+{
+  printf("enter: pid: %d -- comm: %s -- args->filename: %s\n", pid, comm, str(args->filename));
+}
+
+kprobe:security_bprm_check
+{
+  $b = (struct linux_binprm *)arg0;
+  printf("bprm: pid: %d -- comm: %s -- filename: %s\n", pid, comm, str($b->filename));
+}
+
+tracepoint:sched:sched_process_exec
+{
+  printf("sched_exec: pid: %d -- comm: %s -- (filename omitted, field unreliable)\n", pid, comm);
+}
+
+tracepoint:syscalls:sys_exit_execve
+{
+  printf("exit: pid: %d -- comm: %s -- return_code: %d\n", pid, comm, args->ret);
+}
